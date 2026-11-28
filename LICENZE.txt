@@ -1,0 +1,14 @@
+GrainGo — componenti di terze parti e licenze
+
+- Core Arduino per ESP32 (arduino-esp32), Espressif: LGPL 2.1 o successiva.
+  GrainGo viene distribuito con i sorgenti completi, quindi puoi ricompilarlo
+  con un'altra versione del core (vedi README, "Compilare da sorgente").
+- ESP-IDF, Espressif: Apache License 2.0.
+- LovyanGFX (grafica), lovyan03: licenza FreeBSD; include parti di
+  Adafruit GFX/ILI9341 (licenza BSD/MIT) e font di TFT_eSPI.
+- Font Exo 2 (Natanael Gama) e Orbitron (Matt McInerney):
+  SIL Open Font License 1.1. In src/fonts/ sono convertiti in bitmap.
+- Riverbero basato sull'algoritmo Freeverb di Jezar at Dreampoint (pubblico dominio).
+
+ODROID-GO è un marchio di Hardkernel Co., Ltd. GrainGo è un progetto
+indipendente, non affiliato a Hardkernel.

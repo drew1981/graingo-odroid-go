@@ -1,0 +1,32 @@
+GrainGo 1.0 — player granulare per ODROID-GO (ESP32, 2018)
+di wired.velvet
+
+INSTALLAZIONE (USB, consigliata)
+1. Collega la console al computer col cavo micro USB e accendila.
+   Se la porta non compare, installa il driver USB CP210x di Silicon Labs.
+2. Con Chrome o Edge apri il flasher web di Espressif:
+   https://espressif.github.io/esptool-js/
+3. Premi Connect e scegli la porta della console, poi Erase Flash.
+4. Scegli GrainGo_flash_0x0.bin, indirizzo 0x0, e premi Program.
+5. Riavvia. Tieni premuto A per suonare il suono demo.
+   Metti i tuoi WAV nella cartella /graingo della microSD.
+
+CON IL LAUNCHER HARDKERNEL
+Copia GrainGo.fw nella cartella /odroid/firmware della microSD.
+
+Per tornare a Retro-Go o a un altro firmware, scrivi la sua immagine
+allo stesso modo all'indirizzo 0x0. La microSD non viene toccata.
+
+---
+
+INSTALL (USB, recommended)
+1. Connect the console to your computer with the micro USB cable and switch it on.
+   If no port shows up, install the Silicon Labs CP210x USB driver.
+2. In Chrome or Edge open the Espressif web flasher:
+   https://espressif.github.io/esptool-js/
+3. Press Connect and pick the console's port, then Erase Flash.
+4. Pick GrainGo_flash_0x0.bin, address 0x0, and press Program.
+5. Restart. Hold A to play the demo sound.
+   Put your WAV files in the /graingo folder on the microSD.
+
+With the Hardkernel launcher: copy GrainGo.fw to /odroid/firmware on the microSD.
